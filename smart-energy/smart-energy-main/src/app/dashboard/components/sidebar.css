@@ -1,0 +1,22 @@
+.MuiListItemText-root .MuiTypography-root {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-align: center;
+}
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+}
+
+.active-text .MuiTypography-root {
+    font-weight: 800;
+}
+
+.MuiListItemButton-root.active-button {
+    background-color: #f4eebb ;
+}
+
+.MuiListItemButton-root.active-button:hover {
+    background-color: #c5bf93;
+}
